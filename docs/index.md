@@ -16,7 +16,7 @@ hero:
       text: Developer Docs
       link: /developer/
     - theme: alt
-      text: View on GitHub
+      text: View Upstream on GitHub
       link: https://github.com/shiaho777/web-to-app
 
 features:
