@@ -500,7 +500,7 @@ function themeConfig(lang: Lang, prefix: string) {
       formatOptions: { dateStyle: 'medium' }
     },
     editLink: {
-      pattern: 'https://github.com/shiaho777/web-to-app/edit/main/docs/:path',
+      pattern: 'https://github.com/qq145968/web-to-app/edit/main/docs/:path',
       text: isZh ? '在 GitHub 上编辑此页' : 'Edit this page on GitHub'
     },
     footer: {
@@ -569,7 +569,7 @@ export default defineConfig({
       }
     },
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/shiaho777/web-to-app' },
+      { icon: 'github', link: 'https://github.com/qq145968/web-to-app' },
       { icon: 'x', link: 'https://x.com/shiaho777' }
     ]
   }
